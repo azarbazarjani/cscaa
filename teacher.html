@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>پنل استاد</h2>
+
+<textarea id="msg"></textarea>
+<br>
+<button onclick="sendMsg()">ارسال</button>
+
+<script>
+
+const ws = new WebSocket("wss://YOUR-APP.onrender.com");
+
+function sendMsg() {
+  ws.send(document.getElementById("msg").value);
+}
+
+</script>
+
+</body>
+</html>
